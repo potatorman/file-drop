@@ -131,7 +131,7 @@ small{color:#697381}
     <label class="field" for="file">File</label>
     <input id="file" type="file" required>
     <small>Any supported file type. Maximum 10 MiB. Links expire after 48 hours.</small>
-    <button id="submit" type="submit">Upload file</button>
+    <button id="submit" type="submit">Upload &amp; get direct link</button>
   </form>
   <div id="result" aria-live="polite"></div>
 </main>
