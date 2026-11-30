@@ -158,6 +158,7 @@ function githubHeaders(env) {
     authorization: `Bearer ${env.GITHUB_TOKEN}`,
     accept: "application/vnd.github+json",
     "X-GitHub-Api-Version": API_VERSION,
+    "content-type": "application/json",
     "user-agent": "file-drop-worker",
   });
 }
